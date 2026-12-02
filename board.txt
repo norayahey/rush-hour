@@ -1,0 +1,14 @@
+# Rush Hour board: SIZE <rows> <columns>
+# HUMAN / COMPUTER <vehicle> <exit edge: LEFT|RIGHT|TOP|BOTTOM>
+# VEHICLE <id> <H|V> <length> <top-left cell>   (columns a, b, c... rows 1, 2, 3...)
+SIZE 6 12
+HUMAN A RIGHT
+COMPUTER B LEFT
+VEHICLE A H 2 b2
+VEHICLE B H 2 k5
+VEHICLE C V 3 e1
+VEHICLE D V 2 h2
+VEHICLE E V 3 g4
+VEHICLE F V 2 d5
+VEHICLE G H 2 i1
+VEHICLE H V 2 j3

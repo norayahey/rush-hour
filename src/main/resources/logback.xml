@@ -1,0 +1,12 @@
+<configuration>
+  <!-- log to a file only, so the console stays clean for the game -->
+  <appender name="FILE" class="ch.qos.logback.core.FileAppender">
+    <file>logs/rushhour.log</file>
+    <encoder>
+      <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{20} - %msg%n</pattern>
+    </encoder>
+  </appender>
+  <root level="INFO">
+    <appender-ref ref="FILE"/>
+  </root>
+</configuration>
