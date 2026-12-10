@@ -14,8 +14,8 @@ class ScoreRepositoryTest {
         assertTrue(repo.highScores().isEmpty());
         repo.recordResult("Tom", "Computer");
         repo.recordResult("Tom", "Computer");
-        repo.recordResult("Computer", "Tom");
-        assertEquals(List.of(new ScoreEntry("Tom", 2), new ScoreEntry("Computer", 1)), repo.highScores());
+        repo.recordResult("Computer", "Nora");
+        assertEquals(List.of(new ScoreEntry("Nora", 2), new ScoreEntry("Computer", 1)), repo.highScores());
     }
 
     @Test
@@ -36,6 +36,6 @@ class ScoreRepositoryTest {
     @Test
     void scoreEntryValidates() {
         assertThrows(IllegalArgumentException.class, () -> new ScoreEntry(" ", 0));
-        assertThrows(IllegalArgumentException.class, () -> new ScoreEntry("Tom", -1));
+        assertThrows(IllegalArgumentException.class, () -> new ScoreEntry("Nora", -1));
     }
 }
