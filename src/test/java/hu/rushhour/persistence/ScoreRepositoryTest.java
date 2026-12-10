@@ -12,8 +12,8 @@ class ScoreRepositoryTest {
 
     private static void exercise(ScoreRepository repo) {
         assertTrue(repo.highScores().isEmpty());
-        repo.recordResult("Tom", "Computer");
-        repo.recordResult("Tom", "Computer");
+        repo.recordResult("Nora", "Computer");
+        repo.recordResult("Nora", "Computer");
         repo.recordResult("Computer", "Nora");
         assertEquals(List.of(new ScoreEntry("Nora", 2), new ScoreEntry("Computer", 1)), repo.highScores());
     }
